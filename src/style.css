@@ -26,3 +26,31 @@
 .custom-badge-image{width:58px;height:58px;object-fit:contain;border-radius:10px}.custom-badge-icon{font-size:32px;min-width:58px;text-align:center}
 
 .search-field{display:block;max-width:420px;font-weight:700}.search-field input{display:block;width:100%;margin-top:6px}
+
+/* Preferência da conta; texto e controle mantêm indicação além das cores. */
+:root[data-theme="dark"]{color-scheme:dark;--bg:#101b18;--ink:#edf5f0;--muted:#b3c5bc;--line:#405950;--green:#28795e;--white:#1b2e27}
+:root[data-theme="dark"] body{background:var(--bg);color:var(--ink)}
+:root[data-theme="dark"] :is(.sidebar,.topbar,.card,.stat,.tile,.post,.modal,.activity-box){background:#1b2e27;color:#edf5f0;border-color:#405950}
+:root[data-theme="dark"] :is(.nav button,.crumb,.crumb strong,.page-heading p,.eyebrow,.tile p,.inline-hint,.table td,.table th,.modal>p,.form-grid label,.rank-details span,.sub,.stat-top,.stat small,.card-head p,.empty,.post p,.post-head small,.progress-label,.score-summary b,.activity-box details,.date,.version-info){color:#c1d0c8}
+:root[data-theme="dark"] .top-right>span:not(.pill){color:#c1d0c8!important}
+:root[data-theme="dark"] :is(.nav button:hover,.nav button.active){background:#294b3b;color:#e9f9ef}
+:root[data-theme="dark"] :is(.form-grid input,.form-grid select,.form-grid textarea,.search-field input){background:#13241e;color:#f2f8f4;border:1px solid #638071}
+:root[data-theme="dark"] :is(.btn,.filter-chip){background:#263d32;color:#f2f8f4;border-color:#6e8d7b}
+:root[data-theme="dark"] :is(.btn.primary,.filter-chip.selected){background:#246c53;color:#fff;border-color:#82b79b}
+:root[data-theme="dark"] .btn.light{background:#dcef9b;color:#213e24}
+:root[data-theme="dark"] :is(.notice,.help-card){background:#26392d;border-color:#6a826f;color:#d7e6d8}
+:root[data-theme="dark"] .help-card p{color:#c1d0c8}
+:root[data-theme="dark"] :is(.pill,.avatar,.project-icon,.stat-icon,.profile-avatar){background:#304b3b;color:#dff6e6}
+:root[data-theme="dark"] :is(.first-medal){background:#3f3924;color:#fff5cf;border-color:#a18b49}
+:root[data-theme="dark"] .first-medal p{color:#f4e8c4}
+:root[data-theme="dark"] :is(.badge,.team-full,.delivery-label.delivery-done){background:#28583b;color:#e4ffeb}
+:root[data-theme="dark"] :is(.badge.warn,.team-medium){background:#665218;color:#fff3c5}
+:root[data-theme="dark"] :is(.badge.late,.team-small,.delivery-label.delivery-pending){background:#733933;color:#fff0ed}
+:root[data-theme="dark"] :is(.table td,.invitation,.tile-footer,.subtasks){border-color:#405950}
+:root[data-theme="dark"] :is(a,.text-btn){color:#a4e6c4}
+:root[data-theme="dark"] :is(.success,.score-summary strong){color:#a5efc1}
+:root[data-theme="dark"] .error{color:#ffbcb2}
+:root[data-theme="dark"] :is(button,input,select,textarea):focus-visible{outline-color:#f9d872}
+
+
+.copy-destination{display:grid;gap:8px;margin:8px 0}.copy-destination .btn{justify-self:start}
