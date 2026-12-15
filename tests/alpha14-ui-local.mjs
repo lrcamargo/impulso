@@ -1,6 +1,6 @@
 // Navegador local; toda a rede Supabase é simulada.
 import {chromium} from 'playwright';import assert from 'node:assert/strict';
-const browser=await chromium.launch({headless:true,executablePath:'/home/user/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome',args:['--no-sandbox']});
+const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
 const t='10000000-0000-4000-8000-000000000001',a='20000000-0000-4000-8000-000000000001',g1='30000000-0000-4000-8000-000000000001',g2='30000000-0000-4000-8000-000000000002',old='40000000-0000-4000-8000-000000000001',target='40000000-0000-4000-8000-000000000002',proj='50000000-0000-4000-8000-000000000001',common='40000000-0000-4000-8000-000000000003';let themes={},saved=null,failTheme=false;
 const headers={'Access-Control-Allow-Origin':'*','Access-Control-Allow-Headers':'*','Access-Control-Allow-Methods':'*','Content-Type':'application/json'};
 async function open(role){const page=await browser.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));let id=role==='professor'?t:a;await page.route('https://kknpdwtuvaihixnixzib.supabase.co/**',async route=>{const req=route.request();if(req.method()==='OPTIONS')return route.fulfill({status:200,headers,body:'{}'});let url=new URL(req.url()),body={};try{body=req.postDataJSON()||{}}catch{}let data={};
