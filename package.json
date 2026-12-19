@@ -11,6 +11,7 @@
     "test": "node tests/db.test.mjs && node tests/access-requests.test.mjs && node tests/edit-student.test.mjs && node tests/groups-and-projects.test.mjs && node tests/first-access-medal.test.mjs && node tests/profile-general-tasks.test.mjs && node tests/activities-and-badges.test.mjs && node tests/individual-deliveries.test.mjs && node tests/individual-backfill.test.mjs && node tests/activity-points.test.mjs && node tests/group-admin.test.mjs && node tests/badge-images.test.mjs && node tests/delivery-destination.test.mjs && node tests/mural-channels.test.mjs && node tests/combined-install.test.mjs && node tests/delivery-link-copy.test.mjs && node tests/theme-alpha14.test.mjs && node tests/link-submission.test.mjs"
   },
   "dependencies": {
+    "@supabase/server": "1",
     "@supabase/supabase-js": "^2.49.0"
   },
   "devDependencies": {
